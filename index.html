@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIVERTIMEXPO </title>
+    <style>
+        /* Reseteo básico y fuente */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Arial', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Configuración del fondo */
+        .contenedor-principal {
+            background-image: url('fondo.png'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: center;
+            color: #004a99; /* Azul purificadora */
+        }
+
+        /* Título Principal */
+        h1 {
+            font-size: 5rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 8px rgba(255,255,255,0.9);
+            letter-spacing: 3px;
+                        box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+                                    border-radius: 30px;
+
+
+
+        }
+
+        /* Contenedor para acomodar las imágenes */
+        .seccion-imagenes {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 500px; /* Espacio entre el iPhone y la Pantalla */
+            margin: 30px 0;
+            flex-wrap: wrap; /* Se ajusta si la pantalla es pequeña */
+        } 
+
+        .img-promo {
+            width: 350px; /* Tamaño que definiste */
+            height: auto;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        /* Efecto al pasar el mouse por las imágenes */
+        .img-promo:hover {
+            transform: scale(1.1);
+        }
+
+        /* Texto de la promoción */
+        .promo-texto {
+            font-size: 3.2rem;
+            font-weight: bold;
+            color: #004a99;
+            padding: 15px 40px;
+            border-radius: 50px;
+            margin-top: 20px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+
+
+        }
+
+            .seccion-imagenes1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 500px; /* Espacio entre el iPhone y la Pantalla */
+            margin: 30px 0;
+            flex-wrap: wrap; /* Se ajusta si la pantalla es pequeña */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <!-- Título -->
+        <h1>DIVERTIMEXPO</h1>
+
+        <!-- Sección de imágenes acomodadas -->
+        <div class="seccion-imagenes">
+            <img src="iphone.png" alt="iPhone Promo" class="img-promo">
+            <img src="pantalla.png" alt="Pantalla Promo" class="img-promo">
+
+        </div>
+                        <img src="consolas.png" alt="Pantalla Promo" class="img-promo">
+
+    <div class="seccion-imagenes1">
+            <img src="domesticos.png" alt="iPhone Promo" class="img-promo">
+            <img src="MOTO.png" alt="Pantalla Promo" class="img-promo">
+
+        </div>
+        <!-- Texto inferior -->
+        <p class="promo-texto">¡Dos cortesías gratis!</p>
+    </div>
+
+</body>
+</html>
+
+</html>
