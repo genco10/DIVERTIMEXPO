@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DIVERTIMEXPO </title>
+    <title>DIVERTIMEXPO</title>
     <style>
-        /* Reseteo básico y fuente */
+        /* Reseteo básico */
         body, html {
             margin: 0;
             padding: 0;
-            height: 100%;
+            min-height: 100%;
             font-family: 'Arial', sans-serif;
-            overflow-x: hidden;
+            background-color: #f0f8ff;
         }
 
         /* Configuración del fondo */
@@ -24,96 +24,100 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: flex-start;
             text-align: center;
-            color: #004a99; /* Azul purificadora */
+            padding: 20px;
+            box-sizing: border-box;
         }
 
         /* Título Principal */
         h1 {
-            font-size: 5rem;
-            margin-top: 40px;
-            margin-bottom: 20px;
+            font-size: clamp(2.5rem, 8vw, 5rem); /* Se ajusta solo al tamaño de pantalla */
+            margin: 20px 0;
             text-transform: uppercase;
+            color: #004a99;
             text-shadow: 2px 2px 8px rgba(255,255,255,0.9);
-            letter-spacing: 3px;
-                        box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
-                                    border-radius: 30px;
-
-
-
+            background-color: rgba(255, 255, 255, 0.6);
+            padding: 10px 30px;
+            border-radius: 30px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
         }
 
-        /* Contenedor para acomodar las imágenes */
+        /* Contenedor de Imágenes */
         .seccion-imagenes {
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 500px; /* Espacio entre el iPhone y la Pantalla */
-            margin: 30px 0;
-            flex-wrap: wrap; /* Se ajusta si la pantalla es pequeña */
-        } 
+            gap: 20px; /* Espacio real para que quepan en pantalla */
+            margin: 20px 0;
+            flex-wrap: wrap; /* Importante para celulares */
+            max-width: 1200px;
+        }
 
         .img-promo {
-            width: 350px; /* Tamaño que definiste */
+            width: 100%;
+            max-width: 300px; /* Tamaño ideal */
             height: auto;
             border-radius: 15px;
             transition: transform 0.3s ease;
+            filter: drop-shadow(0px 5px 15px rgba(0,0,0,0.2));
         }
 
-        /* Efecto al pasar el mouse por las imágenes */
         .img-promo:hover {
-            transform: scale(1.1);
+            transform: scale(1.05);
         }
 
-        /* Texto de la promoción */
+        /* Texto de la promoción (Óvalo) */
         .promo-texto {
-            font-size: 3.2rem;
+            font-size: clamp(1.5rem, 5vw, 3.2rem);
             font-weight: bold;
             color: #004a99;
-            padding: 15px 40px;
-            border-radius: 50px;
-            margin-top: 20px;
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 15px 50px;
+            border-radius: 100px; /* Hace el óvalo perfecto */
+            margin: 40px 0;
+            border: 3px solid #004a99;
             box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
-
-
+            display: inline-block;
         }
 
-            .seccion-imagenes1 {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 500px; /* Espacio entre el iPhone y la Pantalla */
-            margin: 30px 0;
-            flex-wrap: wrap; /* Se ajusta si la pantalla es pequeña */
+        /* Ajustes específicos para Celular */
+        @media (max-width: 600px) {
+            .seccion-imagenes {
+                gap: 15px;
+            }
+            .img-promo {
+                max-width: 45%; /* Dos imágenes por fila en celular */
+            }
+            .consolas-central {
+                max-width: 80% !important; /* La consola central más grande */
+            }
         }
-
     </style>
 </head>
 <body>
 
     <div class="contenedor-principal">
-        <!-- Título -->
         <h1>DIVERTIMEXPO</h1>
 
-        <!-- Sección de imágenes acomodadas -->
+        <!-- Primera fila: iPhone y Pantalla -->
         <div class="seccion-imagenes">
-            <img src="iphone.png" alt="iPhone Promo" class="img-promo">
-            <img src="pantalla.png" alt="Pantalla Promo" class="img-promo">
-
+            <img src="iphone.png" alt="iPhone" class="img-promo">
+            <img src="pantalla.png" alt="Pantalla" class="img-promo">
         </div>
-                        <img src="consolas.png" alt="Pantalla Promo" class="img-promo">
 
-    <div class="seccion-imagenes1">
-            <img src="domesticos.png" alt="iPhone Promo" class="img-promo">
-            <img src="MOTO.png" alt="Pantalla Promo" class="img-promo">
-
+        <!-- Imagen Central: Consolas -->
+        <div class="seccion-imagenes">
+            <img src="consolas.png" alt="Consolas" class="img-promo consolas-central">
         </div>
-        <!-- Texto inferior -->
+
+        <!-- Segunda fila: Domésticos y Moto -->
+        <div class="seccion-imagenes">
+            <img src="domesticos.png" alt="Domésticos" class="img-promo">
+            <img src="MOTO.png" alt="Moto" class="img-promo">
+        </div>
+
         <p class="promo-texto">¡Dos cortesías gratis!</p>
     </div>
 
 </body>
-</html>
-
 </html>
